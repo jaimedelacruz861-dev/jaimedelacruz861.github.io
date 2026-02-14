@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favorite Pictures</title>
+
+  <!-- In your Gulp build, this should point to compiled CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body class="page-pictures">
+  <!-- Optional balloons if you want them on this page too -->
+  <div class="balloons balloons--left" aria-hidden="true"></div>
+  <div class="balloons balloons--right" aria-hidden="true"></div>
+
+  <main class="pics-wrap">
+    <section class="pics-frame" aria-label="Favorite Pictures">
+      <div class="pics-card">
+        <h1 class="pics-title">Current Favorite Pictures</h1>
+        <p class="pics-subtitle">These are my current favorite photos of you
+          (they don't wanna fit for some reason) in april we really need take some more in our bruno merch yk
+        </p>
+
+        <div class="polaroids" aria-label="Photo highlights">
+          <!-- Left -->
+          <figure class="polaroid polaroid--left">
+            <div class="polaroid__photo">
+              <img src="images/pic1.jpg" alt="Favorite photo 1" loading="lazy" />
+            </div>
+          </figure>
+
+          <!-- Center -->
+          <figure class="polaroid polaroid--center">
+            <div class="polaroid__photo">
+              <img src="images/pic2.png" alt="Favorite photo 2" loading="lazy" />
+            </div>
+          </figure>
+
+          <!-- Right -->
+          <figure class="polaroid polaroid--right">
+            <div class="polaroid__photo">
+              <img src="images/pic3.jpg" alt="Favorite photo 3" loading="lazy" />
+            </div>
+          </figure>
+        </div><link rel="stylesheet" href="css/styles.css" />
+
+        <a class="home-btn" href="index.html" aria-label="Back to gifts / home">
+          <span class="home-btn__icon">⌂</span>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

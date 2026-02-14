@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Valentine's Day Amor</title>
+
+  <!-- If you're using Gulp, your compiled CSS is usually in dist/css/styles.css -->
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <!-- Heart balloon lanes (behind everything) -->
+  <div class="balloons balloons--left" aria-hidden="true"></div>
+  <div class="balloons balloons--right" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <h1 class="headline">Happy Valentine’s Day Amor</h1>
+
+    <section class="envelope-stage">
+      <p class="tap-hint">(tap the wax to open)</p>
+
+      <!-- Envelope -->
+      <div class="envelope" id="envelope" aria-label="Envelope">
+        <div class="env-back"></div>
+
+        <!-- Letter (hidden until open) -->
+        <div class="letter" id="letter" aria-hidden="true">
+          <div class="paper">
+            <h2>Dear Lucia the hooligan,</h2>
+            <p>
+              The plan was definitely to handwrite a letter but with everything
+              that was going on I knew I would not be able to send it on time.
+              But thankfully I am a tech nerd and you best believe I am going
+              to put effort into the love of my life. Some of this stuff may
+              be a little off as I tried to get things to work but you get the idea okayyy. Anyway, this is just the introduction letter the bigger one is later on trust.
+            </p>
+            <p>
+              Love, <br />
+              Jaime
+            </p>
+
+            <div class="paper-actions">
+              <button class="btn" id="continueBtn" type="button">Continue →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Front folds -->
+        <div class="env-front">
+          <div class="fold left"></div>
+          <div class="fold right"></div>
+          <div class="fold bottom"></div>
+        </div>
+
+        <!-- Flap -->
+        <div class="flap" aria-hidden="true"></div>
+
+        <!-- Wax seal button -->
+        <button class="seal" id="sealBtn" type="button" aria-label="Wax seal (open)">
+          <span class="seal-inner">🩵</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Password Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Password prompt">
+      <h3>🔒 Secret Access</h3>
+      <p>Enter the password to open the letter</p>
+
+      <input id="pw" type="password" placeholder="Password" autocomplete="off" />
+
+      <div class="modal-actions">
+        <button class="btn ghost" id="cancel" type="button">Cancel</button>
+        <button class="btn" id="unlock" type="button">Open</button>
+      </div>
+
+      <p class="error" id="error"></p>
+      <p class="tiny">Hint: Our Anniversary (mmddyyyy)</p>
+    </div>
+  </div>
+
+  <!-- Gifts Modal -->
+  <div class="modal" id="giftsModal" aria-hidden="true">
+    <div class="gifts-card" role="dialog" aria-modal="true" aria-label="Surprise gifts">
+      <button class="gifts-close" id="giftsClose" type="button" aria-label="Close gifts">✕</button>
+
+      <h2 class="gifts-title">Little virtual gifts for you</h2>
+      <p class="gifts-subtitle">
+        I hope these make you smile my poor stressed cougar<br />
+      </p>
+
+      <div class="gift-grid">
+        <button class="gift-btn" id="giftPhotos" type="button" aria-label="Favorite photos">
+          <span class="gift-heart">❤</span>
+        </button>
+
+        <button class="gift-btn" id="giftSong" type="button" aria-label="Song that reminds me of us">
+          <span class="gift-heart">❤</span>
+        </button>
+
+        <button class="gift-btn" id="giftLetter" type="button" aria-label="Another letter">
+          <span class="gift-heart">❤</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- If you're using Gulp, your compiled JS is usually in dist/js/script.js -->
+</body>
+</html>
